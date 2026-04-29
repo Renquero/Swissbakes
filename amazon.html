@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon | Swiss Bake Premium Biscuits</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .brand-hero { padding: 180px 0 100px; background-color: var(--bg-gray); }
+        .brand-hero-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 80px; }
+        .brand-hero-img img { width: 100%; filter: drop-shadow(0 30px 60px rgba(0,0,0,0.15)); }
+        .brand-info h1 { font-size: 4.5rem; color: var(--primary-color); margin-bottom: 20px; }
+        .brand-description { font-size: 1.25rem; margin-bottom: 40px; color: var(--text-light); }
+        .nutrition-table { width: 100%; border-collapse: collapse; margin-top: 40px; }
+        .nutrition-table th, .nutrition-table td { padding: 15px; text-align: left; border-bottom: 1px solid #ddd; }
+        .related-section { padding: 100px 0; }
+        @media (max-width: 900px) { .brand-hero-grid { grid-template-columns: 1fr; text-align: center; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <nav class="nav-group nav-left">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Our Brands</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                </ul>
+            </nav>
+            <a href="index.html" class="logo">
+                <img src="images/swissbake_logo.png" alt="Swiss Bake Logo">
+            </a>
+            <nav class="nav-group nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html#news">News</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="index.html#contact" class="btn btn-primary btn-sm">Find Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="brand-hero">
+            <div class="container brand-hero-grid">
+                <div class="brand-hero-img">
+                    <img src="images/high.png" alt="Amazon Biscuits">
+                </div>
+                <div class="brand-info">
+                    <span class="brand-tag">Adventure & Energy</span>
+                    <h1>Amazon</h1>
+                    <p class="brand-description">Unleash your adventurous side. Amazon biscuits are built for energy and flavor, providing a powerful crunch for the bold.</p>
+                    <div class="brand-meta">
+                        <p><strong>Pack Sizes:</strong> 100g, 250g</p>
+                        <p><strong>Flavor Profile:</strong> Bold crunch, malted notes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <h2>Product Details</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px;">
+                    <div>
+                        <h3>Ingredients</h3>
+                        <p>Wheat Flour, Malt Extract, Sugar, Vegetable Fat, Glucose Syrup, Salt, Milk Solids.</p>
+                        <table class="nutrition-table">
+                            <thead>
+                                <tr><th>Energy Info</th><th>Per 100g</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Energy</td><td>510 kcal</td></tr>
+                                <tr><td>Protein</td><td>7.2g</td></tr>
+                                <tr><td>Fat</td><td>22g</td></tr>
+                                <tr><td>Carbohydrates</td><td>70g</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding" style="background-color: var(--white); border-top: 1px solid #eee;">
+            <div class="container">
+                <h2 class="section-title">Product Gallery</h2>
+                <div class="product-gallery">
+                    <div class="gallery-item"><img src="images/milky.png" alt="Gallery 1" "></div>
+                    <div class="gallery-item"><img src="images/save.png" alt="Gallery 2"></div>
+                    <div class="gallery-item"><img src="images/burst.png" alt="Gallery 3" ></div>
+                    <div class="gallery-item"><img src="images/give.png" alt="Gallery 4" ></div>
+                    <div class="gallery-item"><img src="images/monsta_bites.png" alt="Gallery 5" ></div>
+                    <div class="gallery-item"><img src="images/baby.png" alt="Gallery 6" "></div>
+					<div class="gallery-item"><img src="images/meleki.png" alt="Gallery 7" "></div>
+					<div class="gallery-item"><img src="images/marie.png" alt="Gallery 8" "></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="related-section bg-gray">
+            <div class="container">
+                <h2 class="section-title">You Might Also Like</h2>
+                <div class="brand-grid">
+                    <article class="brand-card">
+                        <img src="images/chelsea (1).png" alt="Chelsea" class="brand-img">
+                        <h3>Chelsea</h3>
+                        <a href="chelsea.html" class="read-more">View Brand <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <img src="images/swissbake_logo.png" alt="Swiss Bake Logo" class="footer-logo" height="80">
+                    <p style="opacity: 0.8;">Crafting Quality Biscuits for Zambia and Beyond Since 2016.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/Swissbake/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/swiss_bake/" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://zm.linkedin.com/company/swiss-bake" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/@swissbakezm" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Our Brands</h4>
+                    <ul class="footer-links">
+                        <li><a href="chelsea.html">Chelsea</a></li>
+                        <li><a href="amazon.html">Amazon</a></li>
+                        <li><a href="bibi.html">Bibi Biscuits</a></li>
+                        <li><a href="cookie-joe.html">Cookie Joe</a></li>
+                        <li><a href="nyama-soya.html">Nyama Soya</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#news">News & Media</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2024 Swiss Bake. All rights reserved. Part of the <a href="https://www.tradekings.co.zm/" style="color: var(--secondary-color); font-weight: 600;">Trade King Group</a>.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

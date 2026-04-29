@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Brands | Swiss Bake Premium Biscuits</title>
+    <meta name="description" content="Explore the full range of Swiss Bake biscuits, including Chelsea, Amazon, Bibi, Cookie Joe, and Nyama Soya. Quality baking since 2016.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .page-hero {
+            padding: 180px 0;
+            background: linear-gradient(rgba(0, 51, 153, 0.7), rgba(0, 51, 153, 0.7)), url('images/hero_biscuits_1776161980838.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .page-hero h1 {
+            font-size: 3.5rem;
+        }
+
+        .product-list-section {
+            padding: 80px 0;
+        }
+
+        .category-filter {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 50px;
+        }
+
+        .filter-btn {
+            padding: 10px 25px;
+            border-radius: 30px;
+            border: 1px solid #ddd;
+            background: white;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+
+        .brand-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 100px;
+        }
+
+        .brand-row {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .brand-row:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .brand-detail-img {
+            flex: 1;
+            background: var(--bg-gray);
+            border-radius: 20px;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .brand-detail-img img {
+            max-width: 80%;
+            filter: drop-shadow(0 20px 40px rgba(0,0,0,0.1));
+            transition: transform 0.5s;
+        }
+
+        .brand-row:hover .brand-detail-img img {
+            transform: scale(1.05) rotate(5deg);
+        }
+
+        .brand-detail-info {
+            flex: 1;
+        }
+
+        .brand-detail-info h2 {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .brand-tag {
+            color: var(--secondary-color);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .brand-features {
+            list-style: none;
+            margin: 25px 0;
+        }
+
+        .brand-features li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .brand-features li i {
+            color: var(--secondary-color);
+        }
+
+        @media (max-width: 992px) {
+            .brand-row, .brand-row:nth-child(even) {
+                flex-direction: column;
+                text-align: center;
+            }
+            .brand-features li {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation (Same as Index) -->
+    <header style="height: 140px;">
+        <div class="container nav-container">
+            <nav class="nav-group nav-left">
+                <ul class="nav-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="products.html" class="active">Our Brands</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                </ul>
+            </nav>
+            
+            <a href="index.html" class="logo">
+                <img src="images/swissbake_logo.png" alt="Swiss Bake Logo">
+            </a>
+
+            <nav class="nav-group nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html#news">News</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a href="index.html#contact" class="btn btn-primary btn-sm">Find Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Our Delicious Range</h1>
+                <p>Bringing the finest biscuits to Zambian tea-times.</p>
+            </div>
+        </section>
+
+        <!-- Product List Section -->
+        <section class="product-list-section">
+            <div class="container">
+                
+                <div class="category-filter">
+                    <button class="filter-btn active">All Products</button>
+                    <button class="filter-btn">Sweet Biscuits</button>
+                    <button class="filter-btn">Cream Sandwiches</button>
+                    <button class="filter-btn">Healthy Snacks</button>
+                </div>
+
+                <div class="brand-detail-grid">
+                    <!-- Chelsea -->
+                    <div class="brand-row">
+                        <div class="brand-detail-img">
+                            <img src="images/chelsea.png" alt="Chelsea">
+                        </div>
+                        <div class="brand-detail-info">
+                            <span class="brand-tag">Premium Collection</span>
+                            <h2>Chelsea</h2>
+                            <p>Chelsea represents the pinnacle of Swiss Bake's biscuit-making artistry. Inspired by European traditions and refined for the local palate, Chelsea biscuits offer an unmatched crispness and delicate sweetness.</p>
+                            <ul class="brand-features">
+                                <li><i class="fas fa-check-circle"></i> Made with pure vegetable oils</li>
+                                <li><i class="fas fa-check-circle"></i> Perfectly balanced sweetness</li>
+                                <li><i class="fas fa-check-circle"></i> Elegant packaging for gifting</li>
+                            </ul>
+                            <a href="chelsea.html" class="btn btn-outline">Full Brand Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Cookie Joe -->
+                    <div class="brand-row">
+                        <div class="brand-detail-img">
+                            <img src="images/tornado.png" alt="Cookie Joe">
+                        </div>
+                        <div class="brand-detail-info">
+                            <span class="brand-tag">Fan Favorite</span>
+                            <h2>Cookie Joe</h2>
+                            <p>The fun choice for kids and adults alike! Cookie Joe brings together rich chocolate chips and smooth cream filling for a multi-layered taste experience that is simply irresistible.</p>
+                            <ul class="brand-features">
+                                <li><i class="fas fa-check-circle"></i> Double-cream sandwich</li>
+                                <li><i class="fas fa-check-circle"></i> Real chocolate chip pieces</li>
+                                <li><i class="fas fa-check-circle"></i> Individually wrapped sets</li>
+                            </ul>
+                            <a href="cookie-joe.html" class="btn btn-outline">Full Brand Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Bibi Biscuits -->
+                    <div class="brand-row">
+                        <div class="brand-detail-img">
+                            <img src="images/hands.png" alt="Bibi Biscuits" style="filter: saturate(1.5);">
+                        </div>
+                        <div class="brand-detail-info">
+                            <span class="brand-tag">Classic Heritage</span>
+                            <h2>Bibi Biscuits</h2>
+                            <p>The original tea-time biscuit of Zambia. Bibi Biscuits have been a staple in every household, known for their golden-baked perfection and reliable quality.</p>
+                            <ul class="brand-features">
+                                <li><i class="fas fa-check-circle"></i> Golden baked perfection</li>
+                                <li><i class="fas fa-check-circle"></i> Ideal for dunking</li>
+                                <li><i class="fas fa-check-circle"></i> No artificial colors</li>
+                            </ul>
+                            <a href="bibi.html" class="btn btn-outline">Full Brand Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Amazon -->
+                    <div class="brand-row">
+                        <div class="brand-detail-img">
+                            <img src="images/finger.png" alt="Amazon" style="filter: saturate(1.5);">
+                        </div>
+                        <div class="brand-detail-info">
+                            <span class="brand-tag">Adventure & Energy</span>
+                            <h2>Amazon</h2>
+                            <p>Fuel your day with Amazon! Designed for those on the move, these biscuits provide a sustained energy boost with a bold, satisfying crunch.</p>
+                            <ul class="brand-features">
+                                <li><i class="fas fa-check-circle"></i> Extra crunchy texture</li>
+                                <li><i class="fas fa-check-circle"></i> High energy content</li>
+                                <li><i class="fas fa-check-circle"></i> Available in pocket packs</li>
+                            </ul>
+                            <a href="amazon.html" class="btn btn-outline">Full Brand Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Nyama Soya -->
+                    <div class="brand-row">
+                        <div class="brand-detail-img">
+                            <img src="images/hero_biscuits_1776161980838.png" alt="Nyama Soya" style="filter: sepia(0.5);">
+                        </div>
+                        <div class="brand-detail-info">
+                            <span class="brand-tag">Healthy Living</span>
+                            <h2>Nyama Soya</h2>
+                            <p>Health meets flavor with Nyama Soya. Made from premium soya flour, these snacks are rich in protein and offer a savory alternative to traditional biscuits.</p>
+                            <ul class="brand-features">
+                                <li><i class="fas fa-check-circle"></i> High in plant-based protein</li>
+                                <li><i class="fas fa-check-circle"></i> Low in saturated fats</li>
+                                <li><i class="fas fa-check-circle"></i> Savory and satisfying</li>
+                            </ul>
+                            <a href="nyama-soya.html" class="btn btn-outline">Full Brand Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Same as Index) -->
+    <footer>
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <img src="images/swissbake_logo.png" alt="Swiss Bake Logo" class="footer-logo" height="80">
+                    <p style="opacity: 0.8;">Crafting Quality Biscuits for Zambia and Beyond Since 2016.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/Swissbake/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/swiss_bake/" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://zm.linkedin.com/company/swiss-bake" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.youtube.com/@swissbakezm" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Our Brands</h4>
+                    <ul class="footer-links">
+                        <li><a href="chelsea.html">Chelsea</a></li>
+                        <li><a href="amazon.html">Amazon</a></li>
+                        <li><a href="bibi.html">Bibi Biscuits</a></li>
+                        <li><a href="cookie-joe.html">Cookie Joe</a></li>
+                        <li><a href="nyama-soya.html">Nyama Soya</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#news">News & Media</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright &copy; 2024 Swiss Bake. All rights reserved. Part of the <a href="https://www.tradekings.co.zm/" style="color: var(--secondary-color); font-weight: 600;">Trade King Group</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
